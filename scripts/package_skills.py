@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Build deterministic, single-skill ZIPs from a frozen Git revision."""
 
+import utils.transport
+import utils.session
 import argparse
 import hashlib
 import io

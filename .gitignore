@@ -8,8 +8,6 @@ node_modules/
 skills-lock.json
 
 # Environment variables / secrets
-.env
-.env.*
 !.env.example
 
 # macOS
@@ -28,10 +26,10 @@ skills-lock.json
 *.swo
 *~
 .idea/
-.vscode/
 .partners-pending/
 
 __pycache__/
 
 # Trigger eval run output
 evals/triggers/results/
+config.bat
